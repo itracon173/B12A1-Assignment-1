@@ -238,3 +238,24 @@ p{
 
     background-image: url("Assets/wc-big.png");
 }
+.div-news{
+
+    width: 1140px;
+    height: 632px;
+
+    background-image: url("ui/newsletter.png");
+
+    display: flex;
+    justify-content: center;
+
+    align-items: center;
+
+    margin: 20px auto;
+
+    background-repeat: no-repeat;
+
+    background-position: center;
+    border-radius: 20px;
+
+    
+}
