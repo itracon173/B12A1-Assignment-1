@@ -157,4 +157,84 @@ p{
     color: #ffffff;            
     font-weight: normal;
     white-space: nowrap;
+}.feedback-class {
+    width: 1140px;
+    height: 49%;
+    margin: 0 auto;
+        padding: 20px 0;
+}
+
+.feedback-class h2 {
+    font-size: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center; 
+    white-space: nowrap;
+    margin: 0 0 20px 0;
+}
+
+.div-feedback{
+
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.focus{
+
+
+    width: 1140px;
+    height: 696px;
+
+    justify-content: center;
+    align-items: center;
+
+    margin: 0 auto;
+    padding: 20px;
+
+
+
+}
+.focus h2{
+
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 2.5em;
+}
+.focus p{
+
+    
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size:16px;
+    
+}
+
+.button-div button{
+
+    display: flex;
+    justify-content: center;
+
+    align-items: center;
+
+    margin: 0 auto;
+
+}
+
+.div-image{
+
+    width: 840px;
+    height: 365px;
+
+    display: flex;
+    justify-content: center;
+
+    align-items: center;
+
+    margin: 20px auto;
+
+    padding-top: 30px;
+
+    border-radius: 48px;
+
+    background-image: url("Assets/wc-big.png");
 }
